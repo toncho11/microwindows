@@ -12,6 +12,7 @@ Home of NXDSKTOP - a x86 graphical desktop environment with companion applicatio
 * nxedit - a new Nano-x based editor - usable, but needs furhter polishing
 * nxselect - a graphical file selector app
 * nxmsg - an app that displays a message box text with title. Text can be alighed left/center/right
+* the browser WebNX is [hosted here](https://github.com/l00nix/ELKSWeb)
 
 Actual code development is done in branches. Main branch is https://github.com/toncho11/microwindows/tree/start_menu
 
