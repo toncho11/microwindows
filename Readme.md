@@ -2,6 +2,9 @@ Home of NXDSKTOP - a x86 graphical desktop environment with companion applicatio
 
 <img width="640" height="480" alt="nxdsktop" src="https://github.com/toncho11/microwindows/blob/master/screenshots/nxdsktop_1.1_img1.png" />
 
+<img width="640" height="480" alt="nxdsktop" src="https://github.com/toncho11/microwindows/blob/master/screenshots/WebNX-NXDSKTOP.png" />
+
+
 * nxdsktop - provides a graphical desktop environment with app launcher and UI dialogs. You can both view an image and view/edit a file by only using the mouse. It provides quick access to some system commands. Nxdsktop is auto-updating the amount of available free/total memory in the lower right corner. This allows you to start several nx applications, but you are always aware how far you can go before you run out of memory. Nxdsktop uses nxselect and nxmsg to provide visual dialogs to the user.
   * How to use nxdsktop? Check the [online help/documentation](https://github.com/toncho11/microwindows/wiki) for more details
   * You can also learn more about its [design principles](https://github.com/toncho11/microwindows/wiki/Design-principles)
